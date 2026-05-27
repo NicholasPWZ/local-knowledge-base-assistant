@@ -1,0 +1,12 @@
+[
+  {
+    "question": "What is this document about?",
+    "expected_keywords": ["document", "about"],
+    "relevant_chunk_ids": []
+  },
+  {
+    "question": "What are the main topics covered?",
+    "expected_keywords": ["topic", "section", "cover"],
+    "relevant_chunk_ids": []
+  }
+]

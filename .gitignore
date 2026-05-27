@@ -1,0 +1,75 @@
+# ── Secrets ────────────────────────────────────────────────────────────────
+.env
+# Mantenha .env.example (sem valores reais) no repositório
+
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# Build / distribuição
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+MANIFEST
+
+# mypy / type checkers
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytype/
+
+# ── Testes ──────────────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+
+# ── Dados gerados (não versionar) ───────────────────────────────────────────
+# Vector store — binários grandes gerados pelo Chroma
+data/chroma/
+
+# Documentos enviados pelos usuários (cada deploy tem os seus)
+data/docs/*
+!data/docs/.gitkeep
+
+# Logs
+logs/*
+!logs/.gitkeep
+*.log
+
+# Cache do modelo HuggingFace (baixado automaticamente)
+.cache/
+**/.cache/
+
+# ── Docker ───────────────────────────────────────────────────────────────────
+# Não ignorar Dockerfile nem docker-compose.yml — eles devem ser versionados
+
+# ── IDEs ────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── SO ───────────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini

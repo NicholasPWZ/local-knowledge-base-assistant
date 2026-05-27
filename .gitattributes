@@ -1,0 +1,46 @@
+# ── Normalização de line endings ────────────────────────────────────────────
+# Git converte para LF no repositório e mantém o padrão do SO ao fazer checkout.
+* text=auto eol=lf
+
+# Scripts shell — sempre LF, mesmo no Windows
+*.sh   text eol=lf
+*.bash text eol=lf
+
+# Arquivos Python
+*.py   text eol=lf diff=python
+
+# HTML / CSS / JS
+*.html text eol=lf
+*.css  text eol=lf
+*.js   text eol=lf
+
+# Configurações e documentação
+*.md          text eol=lf
+*.txt         text eol=lf
+*.yml         text eol=lf
+*.yaml        text eol=lf
+*.toml        text eol=lf
+*.cfg         text eol=lf
+*.ini         text eol=lf
+*.env.example text eol=lf
+Dockerfile    text eol=lf
+.dockerignore text eol=lf
+.gitignore    text eol=lf
+
+# ── Arquivos binários (sem diff de texto) ───────────────────────────────────
+*.pdf  binary
+*.xlsx binary
+*.xls  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.woff binary
+*.woff2 binary
+*.ttf  binary
+*.eot  binary
+
+# ── Diffs semânticos ────────────────────────────────────────────────────────
+# Melhora a legibilidade de diffs Python no git log / GitHub
+*.py diff=python

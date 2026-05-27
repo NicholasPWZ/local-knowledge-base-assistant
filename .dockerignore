@@ -1,0 +1,28 @@
+# Ambiente virtual e cache Python
+.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ferramentas de desenvolvimento
+.pytest_cache/
+.git/
+.gitignore
+
+# Dados gerados localmente (montados como volume no container)
+data/chroma/
+logs/
+
+# Variáveis de ambiente (passadas via env_file no compose, não copiadas na imagem)
+.env
+
+# Arquivos de IDE e SO
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# Cache do modelo HuggingFace local (o build do Docker baixa o próprio)
+.cache/

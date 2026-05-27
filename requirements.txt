@@ -1,0 +1,29 @@
+# Core AI / LLM
+google-genai>=1.0.0          # Gemini SDK — generation + Google embeddings (novo SDK oficial)
+langchain-google-genai>=1.0.0 # LangChain wrapper for Gemini (used in generation step)
+
+# RAG pipeline
+langchain>=0.2.0             # used for text splitters and document loaders
+langchain-text-splitters>=0.2.0 # RecursiveCharacterTextSplitter
+langchain-community>=0.2.0   # community loaders (PDF, etc.)
+chromadb>=0.5.0              # local vector store
+sentence-transformers>=3.0.0 # local embedding model (free, runs on CPU, no API key needed)
+
+# Document loading
+pypdf>=4.0.0                 # PDF parsing
+openpyxl>=3.1.0              # Excel .xlsx — converts workbook to text (same role as pypdf for PDFs)
+python-dotenv>=1.0.0         # .env file loading
+pydantic-settings>=2.3.0     # typed settings loaded from .env
+
+# CLI
+typer>=0.12.0                # clean CLI framework
+rich>=13.0.0                 # pretty terminal output
+
+# Web API (used later)
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9    # required for FastAPI file uploads (multipart/form-data)
+
+# Dev / test
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
